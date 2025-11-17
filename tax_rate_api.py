@@ -715,7 +715,17 @@ def load_tax_data():
                         {"bracket": 0, "rate": 0.0}
                     ],
                     "married_joint": [
-                        {"bracket": 0,
+                        {"bracket": 0, "rate": 0.0}
+                    ],
+                    "head_of_household": [
+                        {"bracket": 0, "rate": 0.0}
+                    ],
+                    "married_separate": [
+                        {"bracket": 0, "rate": 0.0}
+                    ]
+                }
+            }
+        }
         with open('data/state_tax_rates.json', 'w') as f:
             json.dump(state_tax_data, f, indent=2)
     
